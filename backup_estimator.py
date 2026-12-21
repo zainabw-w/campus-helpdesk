@@ -48,6 +48,9 @@ def main():
 
     if needed_mb <= available_mb:
         print("Result: The backup FITS.")
+        
+        if total_mb >= 0.8 * available_mb:
+    print("Warning: Low space after backup (80% or more used).")
         # Extra feature: low-space warning if over 80% full
         if needed_mb >= 0.8 * available_mb:
             print("Warning: Low space after backup (80% or more used).")
@@ -57,3 +60,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
